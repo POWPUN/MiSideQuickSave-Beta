@@ -1,0 +1,30 @@
+PASS missing slot
+PASS JSON roundtrip
+PASS gzip roundtrip
+PASS incompatible build
+PASS truncation and recovery
+PASS save after corruption
+PASS checksum and preservation of healthy backup
+PASS both files damaged
+PASS schema mismatch
+PASS invalid coordinate
+PASS extreme transform
+PASS unexpected field type
+PASS duplicate layer
+PASS active director
+PASS truncated gzip
+PASS excessive decompression size
+PASS trailing content
+PASS locked save preserved
+PASS required schema version
+PASS duplicate schema version
+PASS foreign build with valid hash
+PASS null collection
+PASS UI bounds 320x200
+PASS UI bounds 640x400
+PASS UI bounds 960x540
+PASS UI bounds 1280x720
+PASS UI bounds 1920x1080
+PASS UI bounds 3440x1440
+PASS UI bounds 3840x2160
+PASS no orphan temporary files

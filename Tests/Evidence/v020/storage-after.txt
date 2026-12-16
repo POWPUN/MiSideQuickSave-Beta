@@ -1,0 +1,3 @@
+Scene=Scene 6 - BasementFirst, nodes=43, bytes=19302
+load n=100 median=1.451ms p95=2.461ms allocated=105456B/op
+save n=100 median=30.456ms p95=38.334ms allocated=296648B/op

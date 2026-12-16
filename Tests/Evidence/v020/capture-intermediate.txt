@@ -1,0 +1,99 @@
+[Message: Preloader] BepInEx 6.0.0-be.697 - MiSideFull
+[Message: Preloader] Built from commit 53625800b86f6c68751445248260edf0b27a71c2
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2021.3.35f1
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Info   : Preloader] 0 patcher plugins loaded
+[Info   : Preloader] 0 assemblies discovered
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 2 plugins to load
+[Info   :   BepInEx] Loading [MiSide Quick Save 0.2.0]
+[Info   :Il2CppInterop] Registered mono type MiSideQuickSave.Runner in il2cpp domain
+[Info   :   BepInEx] Loading [Console Unlocker 1.2.1]
+[Info   :Il2CppInterop] Registered mono type ConsoleUnlocker in il2cpp domain
+[Message:   BepInEx] Chainloader startup complete
+[Info   :MiSide Quick Save] Ready: F5 save / F9 load
+[Info   :MiSide Quick Save] LAB scene=SceneAihasto
+[Info   :MiSide Quick Save] Console Unlocker: TogglePause F9 -> F8 for this session only
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=SceneMenu
+[Info   :MiSide Quick Save] LAB qs-test=bench step=0 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=Scene 6 - BasementFirst
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Discovered PlayerMove: rotX rotY canRun needRun speed speedAnim moveH moveV speedVelocity speedPlayer moveSlow canSit needSit sit timeSitStart timeSitStop zoom timeZoom zoomWas hideItem blockInteractive
+[Info   :MiSide Quick Save] Discovered Camera: fieldOfView
+[Info   :MiSide Quick Save] Discovered GameController: timeGameplay canChangeItemForHands showInventoryForHands crosshairHide crosshairHideOnly
+[Info   :MiSide Quick Save] Discovered World: indexHint indexPosHintScreen showHint
+[Info   :MiSide Quick Save] Discovered WorldPlayer: ringOnPlayer scarOnPlayer
+[Info   :MiSide Quick Save] Discovered Trigger_Event: triggerActive enterTime exitTime
+[Info   :MiSide Quick Save] Discovered ObjectInteractive: active timeDeactiveNow
+[Info   :MiSide Quick Save] Discovered MitaPerson: canRotate timeRotate nmaSpeed speedRotateLerp faceEmotion indexTextureFaceLayer indexTextureFaceLayerNow
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 1 ms=241.145 bytes=1514144 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=2 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 2 ms=15.830 bytes=239032 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=3 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 3 ms=16.068 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=4 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 4 ms=18.953 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=5 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 5 ms=18.540 bytes=337776 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=6 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 6 ms=22.119 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=7 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 7 ms=18.589 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=8 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 8 ms=15.170 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=9 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 9 ms=14.907 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=10 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 10 ms=19.743 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=11 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 11 ms=17.445 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=12 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 12 ms=18.015 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=13 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 13 ms=17.894 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=14 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 14 ms=17.722 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=15 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 15 ms=19.261 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=16 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 16 ms=15.541 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=17 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 17 ms=17.796 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=18 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 18 ms=18.699 bytes=238944 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=19 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 19 ms=15.436 bytes=239048 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=20 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 20 ms=14.569 bytes=238936 nodes=43
+[Info   :MiSide Quick Save] LAB qs-test=bench step=21 scene=Scene 6 - BasementFirst player=(11.20, 0.00, -9.50) pitch=25 last=
+[Info   :MiSide Quick Save] Scene Scene 6 - BasementFirst: 43 nodes, 43 components, 3 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] LAB BENCH 21 ms=22.488 bytes=238936 nodes=43

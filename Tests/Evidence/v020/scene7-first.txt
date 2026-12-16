@@ -1,0 +1,71 @@
+[Message: Preloader] BepInEx 6.0.0-be.697 - MiSideFull
+[Message: Preloader] Built from commit 53625800b86f6c68751445248260edf0b27a71c2
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2021.3.35f1
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Info   : Preloader] 0 patcher plugins loaded
+[Info   : Preloader] 0 assemblies discovered
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 2 plugins to load
+[Info   :   BepInEx] Loading [MiSide Quick Save 0.2.0]
+[Info   :Il2CppInterop] Registered mono type MiSideQuickSave.Runner in il2cpp domain
+[Info   :   BepInEx] Loading [Console Unlocker 1.2.1]
+[Info   :Il2CppInterop] Registered mono type ConsoleUnlocker in il2cpp domain
+[Message:   BepInEx] Chainloader startup complete
+[Info   :MiSide Quick Save] Ready: F5 save / F9 load
+[Info   :MiSide Quick Save] LAB scene=SceneAihasto
+[Info   :MiSide Quick Save] Console Unlocker: TogglePause F9 -> F8 for this session only
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=SceneMenu
+[Info   :MiSide Quick Save] LAB qs-test=save step=0 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=save step=1 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=Scene 7 - Backrooms
+[Info   :MiSide Quick Save] LAB qs-test=save step=1 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=
+[Info   :MiSide Quick Save] Saving... Capturing this chapter
+[Info   :MiSide Quick Save] Discovered PlayerMove: rotX rotY canRun needRun speed speedAnim moveH moveV speedVelocity speedPlayer moveSlow canSit needSit sit timeSitStart timeSitStop zoom timeZoom zoomWas hideItem blockInteractive
+[Info   :MiSide Quick Save] Discovered Camera: fieldOfView
+[Info   :MiSide Quick Save] Discovered GameController: timeGameplay canChangeItemForHands showInventoryForHands crosshairHide crosshairHideOnly
+[Info   :MiSide Quick Save] Discovered World: indexHint indexPosHintScreen showHint
+[Info   :MiSide Quick Save] Discovered WorldPlayer: ringOnPlayer scarOnPlayer
+[Info   :MiSide Quick Save] Discovered Trigger_Event: triggerActive enterTime exitTime
+[Info   :MiSide Quick Save] Discovered ObjectInteractive: active timeDeactiveNow
+[Info   :MiSide Quick Save] Discovered Location7: mitaCapFree carrotFall countCarrot tetrisUsed
+[Info   :MiSide Quick Save] Discovered ObjectDoor: lockDoor open angleNow openAngle openAngleRotate animationTimeAngle angleJoint
+[Info   :MiSide Quick Save] Discovered MitaPerson: canRotate timeRotate nmaSpeed speedRotateLerp faceEmotion indexTextureFaceLayer indexTextureFaceLayerNow
+[Info   :MiSide Quick Save] Scene Scene 7 - Backrooms: 39 nodes, 40 components, 4 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] Game Saved Successfully Scene 7 - Backrooms  /  F9 to load
+[Info   :MiSide Quick Save] LAB qs-test=save step=2 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=Game Saved Successfully
+[Info   :MiSide Quick Save] Saving... Capturing this chapter
+[Info   :MiSide Quick Save] Scene Scene 7 - Backrooms: 39 nodes, 40 components, 4 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] Game Saved Successfully Scene 7 - Backrooms  /  F9 to load
+[Info   :MiSide Quick Save] LAB qs-test=save step=3 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=Game Saved Successfully
+[Info   :MiSide Quick Save] LAB screenshot requested
+[Info   :MiSide Quick Save] LAB qs-test=save step=4 scene=Scene 7 - Backrooms player=(-20.90, 0.00, 9.23) pitch=-10 last=Game Saved Successfully
+[Info   :MiSide Quick Save] Loading... Checking quick save
+[Info   :MiSide Quick Save] Scene Scene 7 - Backrooms: 39 nodes, 40 components, 4 animators, 0 timelines, 0 inventory
+[Info   :MiSide Quick Save] Game Loaded Successfully Scene 7 - Backrooms
+[Info   :MiSide Quick Save] LAB qs-test=save step=5 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=Game Loaded Successfully
+[Info   :MiSide Quick Save] Loading... Checking quick save
+[Info   :MiSide Quick Save] Scene Scene 7 - Backrooms: 38 nodes, 39 components, 4 animators, 0 timelines, 0 inventory
+[Warning:MiSide Quick Save] MiSideQuickSave.Unsupported: Object count changed
+   at MiSideQuickSave.GameState.Preflight(Snapshot target, Snapshot current)
+   at MiSideQuickSave.Controller.Restore()
+   at MiSideQuickSave.Controller.BeginRestore()
+   at MiSideQuickSave.Controller.Tick()
+[Info   :MiSide Quick Save] Unsupported Game State Object count changed
+[Info   :MiSide Quick Save] LAB qs-test=save step=6 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=Unsupported Game State
+[Info   :MiSide Quick Save] Loading... Checking quick save
+[Info   :MiSide Quick Save] Scene Scene 7 - Backrooms: 38 nodes, 39 components, 4 animators, 0 timelines, 0 inventory
+[Warning:MiSide Quick Save] MiSideQuickSave.Unsupported: Object count changed
+   at MiSideQuickSave.GameState.Preflight(Snapshot target, Snapshot current)
+   at MiSideQuickSave.Controller.Restore()
+   at MiSideQuickSave.Controller.BeginRestore()
+   at MiSideQuickSave.Controller.Tick()
+[Info   :MiSide Quick Save] Unsupported Game State Object count changed
+[Info   :MiSide Quick Save] LAB qs-test=save step=7 scene=Scene 7 - Backrooms player=(-21.40, 0.00, 9.30) pitch=0 last=Unsupported Game State

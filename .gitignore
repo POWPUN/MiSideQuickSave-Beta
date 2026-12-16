@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+*.zip
+
+Tests/Evidence/*
+!Tests/Evidence/v020/
+Tests/Evidence/v020/*.png
+Tests/Evidence/v020/build.txt

@@ -1,0 +1,11 @@
+PASS Cross-scene native hashes unchanged (12 files)
+PASS Scene 2 to 6 settled verification
+PASS Deferred save after dialogue
+PASS Two writes despite overlapping requests
+PASS Player pitch was changed
+PASS Three scene 7 restores
+PASS Restart from menu with damaged main slot
+capture-before n=20 nodes=43 median=16.575ms p95=19.736ms allocated=387544B
+capture-after n=20 nodes=43 median=10.688ms p95=12.986ms allocated=233656B
+capture7-before n=20 nodes=39 median=52.599ms p95=62.662ms allocated=1242008B
+capture7-after n=20 nodes=38 median=31.017ms p95=39.513ms allocated=294168B

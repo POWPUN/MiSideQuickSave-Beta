@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameRoot Condition="'$(GameRoot)'==''">$(MSBuildProjectDirectory)\..</GameRoot>
+    <Interop>$(GameRoot)\BepInEx\interop</Interop>
+    <Core>$(GameRoot)\BepInEx\core</Core>
+    <Version>0.2.0</Version>
+    <DefineConstants Condition="'$(Lab)'=='true'">$(DefineConstants);LAB</DefineConstants>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Core)\BepInEx.Core.dll;$(Core)\BepInEx.Unity.IL2CPP.dll;$(Core)\Il2CppInterop.Runtime.dll;$(Core)\0Harmony.dll" Private="false"/>
+    <Reference Include="$(Interop)\Assembly-CSharp.dll;$(Interop)\Il2Cppmscorlib.dll;$(Interop)\Il2CppSystem.dll;$(Interop)\UnityEngine.*Module.dll;$(Interop)\UnityEngine.SharedInternalsModule.dll" Private="false"/>
+    <Compile Remove="Tests\**\*.cs"/>
+    <Compile Include="Tests\Lab.cs" Condition="'$(Lab)'=='true'"/>
+  </ItemGroup>
+</Project>
+

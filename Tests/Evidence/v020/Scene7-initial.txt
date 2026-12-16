@@ -1,0 +1,71 @@
+[Message: Preloader] BepInEx 6.0.0-be.697 - MiSideFull
+[Message: Preloader] Built from commit 53625800b86f6c68751445248260edf0b27a71c2
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2021.3.35f1
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Info   : Preloader] 0 patcher plugins loaded
+[Info   : Preloader] 0 assemblies discovered
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 2 plugins to load
+[Info   :   BepInEx] Loading [MiSide Quick Save 0.1.0]
+[Info   :Il2CppInterop] Registered mono type MiSideQuickSave.Runner in il2cpp domain
+[Info   :   BepInEx] Loading [Console Unlocker 1.2.1]
+[Info   :Il2CppInterop] Registered mono type ConsoleUnlocker in il2cpp domain
+[Message:   BepInEx] Chainloader startup complete
+[Info   :MiSide Quick Save] Ready: F5 save / F9 load
+[Info   :MiSide Quick Save] LAB scene=SceneAihasto
+[Info   :MiSide Quick Save] Console Unlocker: TogglePause F9 -> F8 for this session only
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=SceneMenu
+[Info   :MiSide Quick Save] LAB qs-test=bench step=0 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=SceneMenu player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB scene=SceneLoading
+[Info   :MiSide Quick Save] LAB scene=Scene 7 - Backrooms
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
+[Info   :MiSide Quick Save] LAB qs-test=bench step=1 scene=Scene 7 - Backrooms player=- pitch=0 last=
